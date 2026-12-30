@@ -1,0 +1,6 @@
+{
+  "module.farmingmode.ground_action": "地面への動作",
+  "farmingmode.ground_action.off": "無効",
+  "farmingmode.ground_action.path": "道",
+  "farmingmode.ground_action.farmland": "農地"
+}

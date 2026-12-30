@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.haoling.farmingmode.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ModuleDataBuilderMixin",
+    "ModuleFarmingUnitMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

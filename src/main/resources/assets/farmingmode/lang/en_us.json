@@ -1,0 +1,6 @@
+{
+  "module.farmingmode.ground_action": "Ground Action",
+  "farmingmode.ground_action.off": "Off",
+  "farmingmode.ground_action.path": "Path",
+  "farmingmode.ground_action.farmland": "Farmland"
+}
